@@ -104,9 +104,9 @@ The project uses funnel-focused visualizations, including:
 
 ## Dataset
 
-**Source:** Kaggle
+**Source:** [Kaggle](https://www.kaggle.com/datasets/likithagedipudi/job-board-effectiveness-for-college-students)
 
-**Dataset:** Job Board Effectiveness for College Students
+**Dataset:** [Job Board Effectiveness for College Students](https://www.kaggle.com/datasets/likithagedipudi/job-board-effectiveness-for-college-students)
 
 The dataset contains **100,000 student job-search records** with information about applications, interview progression, offers, applicant characteristics, and recruitment platforms.
 
