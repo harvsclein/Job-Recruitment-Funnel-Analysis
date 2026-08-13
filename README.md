@@ -76,3 +76,42 @@ Funnel Analysis
 Export Cleaned Dataset
       ↓
 Conclusion
+```
+
+---
+
+## Visualizations
+
+The project uses funnel-focused visualizations, including:
+
+- Recruitment Funnel
+- Stage-to-Stage Drop-Off
+- Application-to-Acceptance Conversion by Platform
+- Application-to-Acceptance Conversion by Prior Internships
+- Time-to-Offer Distribution
+
+---
+
+## Files Included
+
+| File | Description |
+|---|---|
+| `job_recruitment_funnel_analysis.ipynb` | Jupyter Notebook containing the complete funnel analysis |
+| `job_recruitment_funnel_cleaned.csv` | Cleaned dataset used for the analysis |
+| `README.md` | Project documentation |
+
+---
+
+## Dataset
+
+**Source:** Kaggle
+
+**Dataset:** Job Board Effectiveness for College Students
+
+The dataset contains **100,000 student job-search records** with information about applications, interview progression, offers, applicant characteristics, and recruitment platforms.
+
+---
+
+## Project Focus
+
+This project was intentionally kept focused on **funnel analysis** rather than general exploratory data analysis or dashboard development. The goal is to demonstrate the ability to measure **conversion, drop-off, progression, and bottlenecks within a multi-stage process**.
